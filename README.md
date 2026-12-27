@@ -43,12 +43,13 @@ aptheparker@seoul:~$ career --log
       <b>Technical Support Engineer</b>
       <br><sub>⚡ <b>Agentic Engine · Enterprise AI Platform</b></sub>
       <ul>
-        <li>Supported <b>10+ enterprise clients</b> — troubleshooting deployment, infrastructure &amp; platform issues across server configuration, installation, firewalls, and platform usage</li>
+        <li>Supported <b>30+ enterprise clients</b> — troubleshooting deployment, infrastructure &amp; platform issues across server configuration, installation, firewalls, and platform usage</li>
+        <li>Delivered an <b>on-premise production deployment</b> for a financial-services client — SSO integration and Kubernetes platform upgrades included</li>
         <li>Designed <b>onboarding &amp; migration strategies</b> for SaaS / on-premise deployments — SDK integration, infrastructure configuration, data migration</li>
         <li>Translated customer requirements into <b>AI-powered features</b> and product enhancements</li>
         <li>Built <b>AI-powered internal workflows</b> automating issue diagnosis and customer support</li>
       </ul>
-      <code>SaaS &amp; On-premise</code> <code>SDK Integration</code> <code>AI Workflows</code>
+      <code>SaaS &amp; On-premise</code> <code>Kubernetes</code> <code>SDK Integration</code> <code>AI Workflows</code>
     </td>
   </tr>
   <tr>
@@ -81,6 +82,22 @@ aptheparker@seoul:~$ ls ~/projects --sort=featured
 ```
 
 <table width="100%">
+  <tr>
+    <td colspan="2" valign="top">
+      <h3 align="center">🗓️ <a href="https://shift-aptheparkers-projects.vercel.app">Shift</a></h3>
+      <p align="center"><sub>Schedule-sharing PWA for shift workers</sub></p>
+      <p align="center"><code>Full Stack</code> · <code>Solo</code> · <code>2026.05 – now</code></p>
+      <ul>
+        <li>Built a <b>mobile-first PWA</b> where couples and coworkers share shift schedules, find common days off, and plan together</li>
+        <li>Exposed an <b>MCP server</b> so AI assistants like Claude and ChatGPT can enter shifts, find days off, and suggest plans</li>
+      </ul>
+      <p align="center">
+        <img src="https://img.shields.io/badge/MCP-3B82F6?style=flat-square" alt="MCP"/>
+        <img src="https://img.shields.io/badge/Next.js-161B22?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js"/>
+        <img src="https://img.shields.io/badge/Supabase-161B22?style=flat-square&logo=supabase&logoColor=3FCF8E" alt="Supabase"/>
+      </p>
+    </td>
+  </tr>
   <tr>
     <td width="50%" valign="top">
       <h3 align="center">🤖 Agentic Kingobot</h3>
@@ -142,6 +159,11 @@ aptheparker@seoul:~$ ls ~/projects --sort=featured
   </tr>
 </table>
 
+## ✍️ Writing
+
+- [**One AGENTS.md for Claude Code: Symlinks, a Double Load, and the Fix**](https://dev.to/aptheparker/one-agentsmd-for-claude-code-symlinks-a-double-load-and-the-fix-2gb4) — DEV · 2026.12
+- [**The Cook Forgets Every Night. The Recipe Book Does Not**](https://medium.com/@aptheparker/the-cook-forgets-every-night-the-recipe-book-does-not-7533026695d6) — Medium · 2026.12
+
 ## 🛠️ Tech Stack
 
 <div align="center">
@@ -153,12 +175,14 @@ aptheparker@seoul:~$ ls ~/projects --sort=featured
       <img src="https://img.shields.io/badge/RAG_Systems-3B82F6?style=flat-square" alt="RAG Systems"/>
       <img src="https://img.shields.io/badge/LangChain-161B22?style=flat-square&logo=langchain&logoColor=white" alt="LangChain"/>
       <img src="https://img.shields.io/badge/Vector_DB-3B82F6?style=flat-square" alt="Vector DB"/>
+      <img src="https://img.shields.io/badge/MCP-3B82F6?style=flat-square" alt="MCP"/>
       <img src="https://img.shields.io/badge/Data_Pipelines-3B82F6?style=flat-square" alt="Data Pipelines"/>
     </td>
   </tr>
   <tr>
     <td align="right"><sub><b>Backend</b></sub></td>
     <td>
+      <img src="https://img.shields.io/badge/TypeScript-161B22?style=flat-square&logo=typescript&logoColor=3178C6" alt="TypeScript"/>
       <img src="https://img.shields.io/badge/NestJS-161B22?style=flat-square&logo=nestjs&logoColor=E0234E" alt="NestJS"/>
       <img src="https://img.shields.io/badge/Node.js-161B22?style=flat-square&logo=nodedotjs&logoColor=5FA04E" alt="Node.js"/>
       <img src="https://img.shields.io/badge/Flask-161B22?style=flat-square&logo=flask&logoColor=white" alt="Flask"/>
@@ -177,6 +201,7 @@ aptheparker@seoul:~$ ls ~/projects --sort=featured
     <td>
       <img src="https://img.shields.io/badge/MySQL-161B22?style=flat-square&logo=mysql&logoColor=4479A1" alt="MySQL"/>
       <img src="https://img.shields.io/badge/PostgreSQL-161B22?style=flat-square&logo=postgresql&logoColor=4169E1" alt="PostgreSQL"/>
+      <img src="https://img.shields.io/badge/Supabase-161B22?style=flat-square&logo=supabase&logoColor=3FCF8E" alt="Supabase"/>
       <img src="https://img.shields.io/badge/MongoDB-161B22?style=flat-square&logo=mongodb&logoColor=47A248" alt="MongoDB"/>
       <img src="https://img.shields.io/badge/Redis-161B22?style=flat-square&logo=redis&logoColor=FF4438" alt="Redis"/>
     </td>
@@ -185,6 +210,8 @@ aptheparker@seoul:~$ ls ~/projects --sort=featured
     <td align="right"><sub><b>Infra &amp; Tools</b></sub></td>
     <td>
       <img src="https://img.shields.io/badge/AWS-161B22?style=flat-square" alt="AWS"/>
+      <img src="https://img.shields.io/badge/Kubernetes-161B22?style=flat-square&logo=kubernetes&logoColor=326CE5" alt="Kubernetes"/>
+      <img src="https://img.shields.io/badge/Linux-161B22?style=flat-square&logo=linux&logoColor=FCC624" alt="Linux"/>
       <img src="https://img.shields.io/badge/Docker-161B22?style=flat-square&logo=docker&logoColor=2496ED" alt="Docker"/>
       <img src="https://img.shields.io/badge/Git-161B22?style=flat-square&logo=git&logoColor=F05032" alt="Git"/>
       <img src="https://img.shields.io/badge/Vercel-161B22?style=flat-square&logo=vercel&logoColor=white" alt="Vercel"/>
